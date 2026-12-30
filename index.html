@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Puzzle</title>
+</head>
+<body>
+
+    <!-- Строка 1: ссылка на картинку -->
+    <div>
+        <a href="img/1.mp4">NULL_</a>
+    </div>
+
+    <!-- Строка 2: поле ввода + кнопка -->
+    <div>
+        <input type="text" id="inputUrl">
+        <button type="button" id="btnUrl">Проверить</button>
+    </div>
+
+    <!-- Строка 3: поле ввода + кнопка -->
+    <div>
+        <input type="text" id="inputCode">
+        <button type="button" id="btnCode">Проверить</button>
+    </div>
+
+    <script>
+        var URL_ANSWER = "POSHIEL_NAXUI";
+
+        // Содержимое файла text.txt
+        var CODE_ANSWER = "K8mP-4vR9-xQ2n";
+
+        // Строка 2
+        document.getElementById("btnUrl").addEventListener("click", function () {
+            var value = document.getElementById("inputUrl").value.trim();
+            if (URL_ANSWER !== "__UNKNOWN_CODE__" && value === URL_ANSWER) {
+                window.location.href = "url.txt";
+            }
+        });
+
+        // Строка 3
+        document.getElementById("btnCode").addEventListener("click", function () {
+            var value = document.getElementById("inputCode").value.trim();
+            if (value === CODE_ANSWER) {
+                window.location.href = "merry_hellowen.txt";
+            }
+        });
+    </script>
+
+</body>
+</html>
